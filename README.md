@@ -1,3 +1,13 @@
+---
+title: KA大客户经营多体智能协作系统
+emoji: 🎯
+colorFrom: blue
+colorTo: green
+sdk: docker
+pinned: false
+license: mit
+---
+
 # KA大客户经营多体智能协作系统
 
 纯云端、零部署成本、原生多 Agent 驱动的智能业务管理系统。
@@ -10,7 +20,7 @@
 
 1. [Hugging Face](https://huggingface.co) 账号
 2. [Supabase](https://supabase.com) 项目
-3. OpenAI 或 Anthropic API Key
+3. OpenAI 或 NVIDIA API Key
 
 ### 部署步骤
 

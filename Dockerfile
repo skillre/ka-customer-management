@@ -1,7 +1,5 @@
-"""
-Dockerfile for Hugging Face Spaces deployment.
-Pure cloud deployment - no local runtime required.
-"""
+# Dockerfile for Hugging Face Spaces deployment
+# Pure cloud deployment - no local runtime required
 
 FROM python:3.11-slim
 
