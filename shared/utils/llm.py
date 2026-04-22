@@ -37,12 +37,13 @@ class LLMProvider(ABC):
 
 
 class OpenAIProvider(LLMProvider):
-    """OpenAI GPT provider."""
+    """OpenAI-compatible provider (支持 NVIDIA、DeepSeek 等兼容 API)."""
 
     def __init__(self):
         self.api_key = settings.OPENAI_API_KEY
         self.model = settings.OPENAI_MODEL
-        self.base_url = "https://api.openai.com/v1"
+        # 支持自定义 base_url（NVIDIA、DeepSeek 等兼容 API）
+        self.base_url = settings.OPENAI_BASE_URL or "https://api.openai.com/v1"
 
     async def generate(
         self,

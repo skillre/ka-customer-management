@@ -20,8 +20,9 @@ class Settings(BaseSettings):
     SUPABASE_KEY: str = ""
     SUPABASE_SERVICE_KEY: str = ""
 
-    # LLM Provider
+    # LLM Provider (支持 OpenAI 及兼容 API)
     OPENAI_API_KEY: str = ""
+    OPENAI_BASE_URL: str = ""  # 兼容 API 的 base_url (NVIDIA、DeepSeek 等)
     OPENAI_MODEL: str = "gpt-4-turbo-preview"
     ANTHROPIC_API_KEY: str = ""
     ANTHROPIC_MODEL: str = "claude-3-opus-20240229"
