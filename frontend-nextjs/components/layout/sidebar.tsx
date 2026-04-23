@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { cn } from '@/lib/utils';
 import { NavItem } from './nav-item';
 import {
@@ -28,6 +28,14 @@ const navItems = [
 
 export function Sidebar() {
   const [collapsed, setCollapsed] = useState(false);
+
+  // Set CSS variable for main content margin
+  useEffect(() => {
+    document.documentElement.style.setProperty(
+      '--sidebar-width',
+      collapsed ? '64px' : '240px'
+    );
+  }, [collapsed]);
 
   return (
     <aside
